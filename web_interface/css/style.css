@@ -1,0 +1,153 @@
+body {
+    background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(30, 41, 59, 0.85)), 
+                url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1920&auto=format&fit=crop') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.mailbox-app {
+    width: 100%;
+    max-width: 1200px;
+    height: 85vh;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-emails {
+    background-color: #ffffff;
+    border-right: 1px solid #e2e8f0;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.sidebar-header {
+    padding: 20px;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.email-item {
+    padding: 18px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.email-item:hover {
+    background-color: #f8fafc;
+}
+
+.email-item.active {
+    background-color: #eff6ff;
+    border-left: 4px solid #2563eb;
+}
+
+.email-view {
+    background-color: #f8fafc;
+    height: 100%;
+    overflow-y: auto;
+    padding: 30px;
+}
+
+.email-card {
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.ia-alert-box {
+    border-radius: 10px;
+    display: none;
+    transition: all 0.3s ease;
+}
+
+.ia-alert-box.danger {
+    background-color: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+    display: block;
+}
+
+.ia-alert-box.success {
+    background-color: #f0fdf4;
+    color: #166534;
+    border: 1px solid #86efac;
+    display: block;
+}
+
+.detectable-link {
+    display: inline-block;
+    background-color: #f1f5f9;
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: #2563eb;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.detectable-link:hover {
+    background-color: #e2e8f0;
+    color: #1d4ed8;
+}
+
+/* Section de statistiques en bas de la barre latérale */
+.sidebar-stats {
+    background-color: #1e293b;
+    color: #94a3b8;
+    padding: 15px 20px;
+    font-size: 13px;
+    border-top: 1px solid #334155;
+}
+
+/* Badge de certification vert pour les expéditeurs légitimes */
+.verified-badge {
+    background-color: #d1fae5;
+    color: #065f46;
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+/* Style pour surligner les indices de phishing */
+.phishing-clue {
+    background-color: #fee2e2;
+    border-bottom: 2px dashed #ef4444;
+    padding: 0 2px;
+    color: #991b1b;
+}
+
+/* Notification Toast */
+.custom-toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #1e293b;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transform: translateX(150%);
+    transition: transform 0.5s ease;
+}
+.custom-toast.show {
+    transform: translateX(0);
+}
